@@ -1,0 +1,15 @@
+Case ID,Input,Expected behavior,Actual behavior,Result
+Classification-01,Held-out rows,One prediction per row,"(45,)",PASS
+Classification-02,Development and held-out indices,No overlap,0,PASS
+Classification-03,Single row,"Shape (1,)","(1,)",PASS
+Classification-04,Empty input,ValueError,ValueError,PASS
+Classification-05,Repeat normal case,Same predictions,True,PASS
+Classification-06,Prediction values,Allowed classes or finite numbers,True,PASS
+Classification-07,Shared validation folds,All candidates use identical folds,4,PASS
+Regression-01,Held-out rows,One prediction per row,"(5,)",PASS
+Regression-02,Development and held-out indices,No overlap,0,PASS
+Regression-03,Single row,"Shape (1,)","(1,)",PASS
+Regression-04,Empty input,ValueError,ValueError,PASS
+Regression-05,Repeat normal case,Same predictions,True,PASS
+Regression-06,Prediction values,Allowed classes or finite numbers,True,PASS
+Regression-07,Shared validation folds,All candidates use identical folds,4,PASS

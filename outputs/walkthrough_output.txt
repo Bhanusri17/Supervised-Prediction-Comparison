@@ -1,0 +1,2 @@
+Regression prediction for distance 7: [24.0]
+Classification predictions: [0, 1]

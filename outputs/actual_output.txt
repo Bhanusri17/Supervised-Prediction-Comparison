@@ -1,0 +1,24 @@
+
+Classification: development=133, held-out=45
+Held-out row indices: [35, 93, 7, 28, 87, 42, 18, 60, 98, 130, 62, 102, 155, 156, 20, 121, 64, 22, 51, 177, 143, 164, 23, 48, 118, 84, 10, 66, 38, 94, 39, 132, 100, 138, 173, 108, 58, 176, 134, 105, 166, 112, 14, 129, 76]
+Logistic regression: validation accuracy = 0.9701
+KNN k=5: validation accuracy = 0.9552
+SVM: validation accuracy = 0.9926
+KNN k=3: validation accuracy = 0.9552
+Selected: SVM; held-out metric=0.9778
+Actual: [0, 1, 0, 0, 1, 0, 0, 1, 1, 2, 1, 1, 2, 2, 0, 1, 1, 0, 0, 2, 2, 2, 0, 0, 1, 1, 0, 1, 0, 1, 0, 2, 1, 2, 2, 1, 0, 2, 2, 1, 2, 1, 0, 1, 1]
+Predicted: [0, 1, 0, 0, 1, 0, 0, 1, 1, 1, 1, 1, 2, 2, 0, 1, 1, 0, 0, 2, 2, 2, 0, 0, 1, 1, 0, 1, 0, 1, 0, 2, 1, 2, 2, 1, 0, 2, 2, 1, 2, 1, 0, 1, 1]
+Largest observed error: row=130, actual=2, predicted=1.0000
+
+Regression: development=15, held-out=5
+Held-out row indices: [0, 17, 15, 1, 8]
+Dummy: validation MAE = 20.9492
+Linear: validation MAE = 2.9678
+Polynomial degree=2: validation MAE = 1.1859
+Polynomial degree=3: validation MAE = 1.3682
+Selected: Polynomial degree=2; held-out metric=1.7902
+Actual: [14.92, 85.28, 72.52, 14.08, 39.92]
+Predicted: [14.51, 82.738, 71.068, 16.58, 37.873]
+Largest observed error: row=17, actual=85.28, predicted=82.7384
+
+Tests: 14 / 14 passed
